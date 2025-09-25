@@ -1,0 +1,11 @@
+table.data-grid {
+  border-collapse: collapse;
+  border: 1px solid black;
+  width: 100%;
+}
+
+table.data-grid td,
+table.data-grid th {
+  border: 1px solid black;
+  padding: 5px;
+}

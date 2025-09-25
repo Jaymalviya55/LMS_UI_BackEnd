@@ -1,0 +1,11 @@
+.D-btn{
+  display: flex;
+  gap: 15px;
+  
+
+} 
+.head{
+
+    position: absolute;
+    top: 30px;
+}
